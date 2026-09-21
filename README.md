@@ -6,7 +6,7 @@ Also [check out my portfolio website!](https://aidantze.netlify.app/) It was ini
 Contents (organised by category): 
 - [Passion Projects](#passion-projects)
   - [SelahSearch](#selahsearch) - NLP Worker and API Gateway
-- [Work Experience Projects](#work-experience)
+- [Work Experiences](#work-experience)
   - [Bamlabs](#bamlabs) - AI GTM Engineering
   - [CBA](#commbank) - Software Internship
 - [Thesis Projects](#thesis-projects)
