@@ -58,7 +58,7 @@ This project is currently deployed in a dev build but cannot be deployed to prod
 ### Bamlabs
 AI Engineer, building workflow automation tools and lead lists
 
-> Aug 2026 (and ongoing)
+> Aug 2026 - Dec 2026
 
 > [!IMPORTANT]
 > This work experience is very relevant for industry work! Specifically in AI (GTM)
@@ -66,7 +66,7 @@ AI Engineer, building workflow automation tools and lead lists
 > [!NOTE]
 > This summarises all project work I have done for this company
 
-I currently work at Bamlabs, an AI Go-To-Market (GTM) Engineering startup focused on embedding into other startups, working with them to deliver AI tools and data processes so companies can focus more on their sales closures. I primarily work on building agents that help to automate more of the company's internal workflows such as Lead List building, email/mobile backfill, company and people search, web scraping, mobile DNC washing and task schedulers. These agents are all part of an end-to-end lead list task (e.g. finding decision makers across 100 companies for a particular industry) that the company regularly does for their clients. I use Claude, Clay/Deepline/Firmable (data providers) and other tools to perform these tasks. Other tasks involve cleaning our GitHub repos and shared drives, and performing some research building reports to help identify more client connections.
+I currently (until Dec) work at Bamlabs, an AI Go-To-Market (GTM) Engineering startup focused on embedding into other startups, working with them to deliver AI tools as a service so companies can focus more on their sales closures. I build internal agents that help automate company workflows such as Lead List building, TAM analyses, email/mobile backfill, company and people search, RAG and web scraping. I used these along with Clay/Deepline/Firmable MCP/CLI integrations and a custom API I helped build for PMS-detection and DNC-washing, to accelerate same-day lead-list delivery and TAM analysis for clients. Plus, I migrated legacy CSV logs to Supabase, which involved creating the schemas, running automated tests and revamping the company's time tracker app (Swift + data pipelines sending info to Linear and Slack) for  accurate and reliable logging and alerting of tasks. Other tasks I did include cleaning GitHub repos and shared drives, and performing some research building reports to help identify more client connections.
 
 I learnt how the startup ecosystem is so much different to the big corps, with their fast-paced constantly-changing tech environment. I've learnt the importance of using Claude efficiently but carefully, to deliver client requests quickly but properly, acknowledging the benefits and flaws with the approach, and problem solving to find cheaper or more effective alternates that give me a wider data pool (e.g. different data providers) or accurate results (e.g. linkedIn URLs that actually exist). 
 
