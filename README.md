@@ -56,7 +56,7 @@ This project is currently deployed in a dev build but cannot be deployed to prod
 ## Work Experience
 
 ### Bamlabs
-AI Engineer, building workflow automation tools and lead lists
+AI GTM Engineer, building workflow automation tools and lead lists
 
 > Aug 2026 - Dec 2026
 
